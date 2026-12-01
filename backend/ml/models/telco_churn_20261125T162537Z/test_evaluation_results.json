@@ -1,0 +1,56 @@
+{
+  "Logistic Regression": {
+    "accuracy": 0.7381121362668559,
+    "precision": 0.5042735042735043,
+    "recall": 0.7887700534759359,
+    "f1": 0.6152241918665277,
+    "roc_auc": 0.8334650856389987,
+    "confusion_matrix": [
+      [
+        745,
+        290
+      ],
+      [
+        79,
+        295
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\nNo churn (0)     0.9041    0.7198    0.8015      1035\n   Churn (1)     0.5043    0.7888    0.6152       374\n\n    accuracy                         0.7381      1409\n   macro avg     0.7042    0.7543    0.7084      1409\nweighted avg     0.7980    0.7381    0.7521      1409\n"
+  },
+  "Decision Tree": {
+    "accuracy": 0.7508871540099361,
+    "precision": 0.5221579961464354,
+    "recall": 0.7245989304812834,
+    "f1": 0.606942889137738,
+    "roc_auc": 0.8227750652303082,
+    "confusion_matrix": [
+      [
+        787,
+        248
+      ],
+      [
+        103,
+        271
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\nNo churn (0)     0.8843    0.7604    0.8177      1035\n   Churn (1)     0.5222    0.7246    0.6069       374\n\n    accuracy                         0.7509      1409\n   macro avg     0.7032    0.7425    0.7123      1409\nweighted avg     0.7882    0.7509    0.7617      1409\n"
+  },
+  "Gradient Boosting": {
+    "accuracy": 0.7480482611781405,
+    "precision": 0.5166374781085814,
+    "recall": 0.7887700534759359,
+    "f1": 0.6243386243386243,
+    "roc_auc": 0.8324536929396265,
+    "confusion_matrix": [
+      [
+        759,
+        276
+      ],
+      [
+        79,
+        295
+      ]
+    ],
+    "classification_report": "              precision    recall  f1-score   support\n\nNo churn (0)     0.9057    0.7333    0.8105      1035\n   Churn (1)     0.5166    0.7888    0.6243       374\n\n    accuracy                         0.7480      1409\n   macro avg     0.7112    0.7611    0.7174      1409\nweighted avg     0.8024    0.7480    0.7611      1409\n"
+  }
+}

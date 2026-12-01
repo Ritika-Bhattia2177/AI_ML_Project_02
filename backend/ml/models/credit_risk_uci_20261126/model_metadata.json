@@ -1,0 +1,98 @@
+{
+  "dataset": "UCI Default of Credit Card Clients",
+  "source": "https://doi.org/10.24432/C55S3H",
+  "license": "CC BY 4.0",
+  "target": "default payment next month",
+  "positive_class": 1,
+  "random_state": 42,
+  "test_size": 0.2,
+  "selection": "highest 5-fold training CV F1; ROC-AUC tie-break",
+  "selected_model": "Decision Tree",
+  "selected_test_metrics": {
+    "model": "Decision Tree",
+    "best_params": {
+      "classifier__max_depth": 5,
+      "classifier__min_samples_leaf": 10
+    },
+    "cv_f1": 0.5302356710909941,
+    "accuracy": 0.7418333333333333,
+    "precision": 0.4416403785488959,
+    "recall": 0.6330067822155238,
+    "f1": 0.5202849179312481,
+    "roc_auc": 0.7607057716320295,
+    "confusion_matrix": [
+      [
+        3611,
+        1062
+      ],
+      [
+        487,
+        840
+      ]
+    ]
+  },
+  "rows": 30000,
+  "training_rows": 24000,
+  "test_rows": 6000,
+  "feature_columns": [
+    "LIMIT_BAL",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6",
+    "mean_bill_6m",
+    "mean_payment_6m",
+    "max_recent_delay",
+    "any_recent_delay"
+  ],
+  "categorical_features": [
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE"
+  ],
+  "numeric_features": [
+    "LIMIT_BAL",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6",
+    "mean_bill_6m",
+    "mean_payment_6m",
+    "max_recent_delay",
+    "any_recent_delay"
+  ],
+  "imbalance": "class_weight=balanced for LR and tree; Gradient Boosting trained with stratified data without synthetic resampling"
+}

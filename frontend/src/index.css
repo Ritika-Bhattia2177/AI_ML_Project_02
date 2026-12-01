@@ -1,0 +1,25 @@
+@custom-variant dark (&:where(.dark, .dark *));
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Avenir Next', Avenir, 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Avenir Next', Avenir, 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { min-width: 320px; background: #f5f7fa; }
+body { margin: 0; min-width: 320px; min-height: 100vh; font-family: var(--font-sans); color: #172338; }
+button, input, select { font: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #a3e635; outline-offset: 2px; }
+.dark body { background: #0d1728; color: #e5eaf2; }
+.dark .surface { background-color: #142238; border-color: #263750; color: #e5eaf2; }
+.dark .muted { color: #9aacbf; }
+.dark .field { background-color: #0e1a2b; border-color: #33455d; color: #e7edf5; }
+.dark .table-row { border-color: #263750; }
+.dark .soft-bg { background-color: #192b43; }
+.dark .text-ink { color: #e7edf5; }
+.dark .text-subtle { color: #a2b1c4; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

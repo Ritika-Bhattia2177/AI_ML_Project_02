@@ -1,0 +1,22 @@
+# Python runtime and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Local environment configuration
+.env
+backend/.env
+
+# Local SQLite runtime databases
+backend/data/*.sqlite
+backend/data/*.sqlite3
+backend/data/*.db
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*

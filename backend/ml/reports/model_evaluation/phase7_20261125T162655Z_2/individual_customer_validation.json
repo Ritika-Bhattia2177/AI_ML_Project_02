@@ -1,0 +1,179 @@
+[
+  {
+    "source_row_index": 2034,
+    "churn_probability": 0.14978432346105156,
+    "predicted_class": 0,
+    "predicted_label": "No Churn",
+    "risk_level": "Low Risk",
+    "top_factors_increasing_risk": [
+      {
+        "feature": "TechSupport",
+        "value": "No",
+        "category_level": "No",
+        "transformed_feature": "categorical__TechSupport_No",
+        "log_odds_contribution": 0.2429374783872093,
+        "direction": "increases"
+      },
+      {
+        "feature": "TotalServices",
+        "value": 5,
+        "category_level": null,
+        "transformed_feature": "numerical__TotalServices",
+        "log_odds_contribution": 0.14093154436574706,
+        "direction": "increases"
+      },
+      {
+        "feature": "PaperlessBilling",
+        "value": "Yes",
+        "category_level": "Yes",
+        "transformed_feature": "categorical__PaperlessBilling_Yes",
+        "log_odds_contribution": 0.057495339586088844,
+        "direction": "increases"
+      }
+    ],
+    "top_factors_decreasing_risk": [
+      {
+        "feature": "InternetService",
+        "value": "DSL",
+        "category_level": "DSL",
+        "transformed_feature": "categorical__InternetService_DSL",
+        "log_odds_contribution": -0.4822930082308112,
+        "direction": "decreases"
+      },
+      {
+        "feature": "TenureGroup",
+        "value": "Long",
+        "category_level": "Long",
+        "transformed_feature": "categorical__TenureGroup_Long",
+        "log_odds_contribution": -0.3078215937977333,
+        "direction": "decreases"
+      },
+      {
+        "feature": "OnlineSecurity",
+        "value": "Yes",
+        "category_level": "Yes",
+        "transformed_feature": "categorical__OnlineSecurity_Yes",
+        "log_odds_contribution": -0.254359966245199,
+        "direction": "decreases"
+      }
+    ]
+  },
+  {
+    "source_row_index": 6292,
+    "churn_probability": 0.44859839403476104,
+    "predicted_class": 0,
+    "predicted_label": "No Churn",
+    "risk_level": "Medium Risk",
+    "top_factors_increasing_risk": [
+      {
+        "feature": "InternetService",
+        "value": "Fiber optic",
+        "category_level": "Fiber optic",
+        "transformed_feature": "categorical__InternetService_Fiber optic",
+        "log_odds_contribution": 0.5324374175898081,
+        "direction": "increases"
+      },
+      {
+        "feature": "TotalServices",
+        "value": 6,
+        "category_level": null,
+        "transformed_feature": "numerical__TotalServices",
+        "log_odds_contribution": 0.3102296938234484,
+        "direction": "increases"
+      },
+      {
+        "feature": "OnlineSecurity",
+        "value": "No",
+        "category_level": "No",
+        "transformed_feature": "categorical__OnlineSecurity_No",
+        "log_odds_contribution": 0.3045043756041883,
+        "direction": "increases"
+      }
+    ],
+    "top_factors_decreasing_risk": [
+      {
+        "feature": "PaperlessBilling",
+        "value": "No",
+        "category_level": "No",
+        "transformed_feature": "categorical__PaperlessBilling_No",
+        "log_odds_contribution": -0.3138129178978291,
+        "direction": "decreases"
+      },
+      {
+        "feature": "TenureGroup",
+        "value": "Long",
+        "category_level": "Long",
+        "transformed_feature": "categorical__TenureGroup_Long",
+        "log_odds_contribution": -0.3078215937977333,
+        "direction": "decreases"
+      },
+      {
+        "feature": "MonthlyCharges",
+        "value": 100.0,
+        "category_level": null,
+        "transformed_feature": "numerical__MonthlyCharges",
+        "log_odds_contribution": -0.2835812660156981,
+        "direction": "decreases"
+      }
+    ]
+  },
+  {
+    "source_row_index": 3550,
+    "churn_probability": 0.6999571153016861,
+    "predicted_class": 1,
+    "predicted_label": "Churn",
+    "risk_level": "High Risk",
+    "top_factors_increasing_risk": [
+      {
+        "feature": "Contract",
+        "value": "Month-to-month",
+        "category_level": "Month-to-month",
+        "transformed_feature": "categorical__Contract_Month-to-month",
+        "log_odds_contribution": 0.7743649880364231,
+        "direction": "increases"
+      },
+      {
+        "feature": "InternetService",
+        "value": "Fiber optic",
+        "category_level": "Fiber optic",
+        "transformed_feature": "categorical__InternetService_Fiber optic",
+        "log_odds_contribution": 0.5324374175898081,
+        "direction": "increases"
+      },
+      {
+        "feature": "OnlineSecurity",
+        "value": "No",
+        "category_level": "No",
+        "transformed_feature": "categorical__OnlineSecurity_No",
+        "log_odds_contribution": 0.3045043756041883,
+        "direction": "increases"
+      }
+    ],
+    "top_factors_decreasing_risk": [
+      {
+        "feature": "MonthlyCharges",
+        "value": 96.2,
+        "category_level": null,
+        "transformed_feature": "numerical__MonthlyCharges",
+        "log_odds_contribution": -0.2528539317984399,
+        "direction": "decreases"
+      },
+      {
+        "feature": "TechSupport",
+        "value": "Yes",
+        "category_level": "Yes",
+        "transformed_feature": "categorical__TechSupport_Yes",
+        "log_odds_contribution": -0.19279306902821505,
+        "direction": "decreases"
+      },
+      {
+        "feature": "TenureGroup",
+        "value": "Medium",
+        "category_level": "Medium",
+        "transformed_feature": "categorical__TenureGroup_Medium",
+        "log_odds_contribution": -0.13094523282150544,
+        "direction": "decreases"
+      }
+    ]
+  }
+]

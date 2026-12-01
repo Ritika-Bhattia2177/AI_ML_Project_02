@@ -1,0 +1,175 @@
+FinGuard AI — IBM Telco Customer Churn Dataset Inspection
+====================================================================
+Source repository: https://github.com/IBM/telco-customer-churn-on-icp4d
+Direct CSV source: https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv
+Usage/license: The source IBM GitHub repository contains an Apache License 2.0 file. This records the repository license; verify its applicability to the dataset itself before redistribution.
+Local file: backend/ml/data/raw/telco_customer_churn.csv (source file is not modified by this script)
+SHA-256: 16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91
+
+Dimensions: 7,043 rows × 21 columns
+
+Column descriptions (known from IBM sample schema and field values)
+----------------------------------------------------
+- customerID: Customer account identifier; not a model feature.
+- gender: Customer gender (Female or Male).
+- SeniorCitizen: Senior-citizen indicator (0/1).
+- Partner: Whether the customer has a partner.
+- Dependents: Whether the customer has dependents.
+- tenure: Months the customer has been with the company.
+- PhoneService: Whether phone service is subscribed to.
+- MultipleLines: Multiple-line subscription status, including no phone service.
+- InternetService: Internet service type (DSL, Fiber optic, or No).
+- OnlineSecurity: Online security add-on status, including no internet service.
+- OnlineBackup: Online backup add-on status, including no internet service.
+- DeviceProtection: Device protection add-on status, including no internet service.
+- TechSupport: Technical support add-on status, including no internet service.
+- StreamingTV: Streaming TV add-on status, including no internet service.
+- StreamingMovies: Streaming movies add-on status, including no internet service.
+- Contract: Contract term (month-to-month, one year, or two year).
+- PaperlessBilling: Whether paperless billing is enabled.
+- PaymentMethod: Customer payment method.
+- MonthlyCharges: Current monthly amount charged.
+- TotalCharges: Total amount charged; source CSV stores this as text and has blanks.
+- Churn: Target: whether the customer left (Yes/No).
+
+Column names and pandas data types
+--------------------------------------
+                    dtype
+customerID            str
+gender                str
+SeniorCitizen       int64
+Partner               str
+Dependents            str
+tenure              int64
+PhoneService          str
+MultipleLines         str
+InternetService       str
+OnlineSecurity        str
+OnlineBackup          str
+DeviceProtection      str
+TechSupport           str
+StreamingTV           str
+StreamingMovies       str
+Contract              str
+PaperlessBilling      str
+PaymentMethod         str
+MonthlyCharges    float64
+TotalCharges          str
+Churn                 str
+
+First five records (customerID values shown as supplied)
+-------------------------------------------------
+customerID gender  SeniorCitizen Partner Dependents  tenure PhoneService    MultipleLines InternetService OnlineSecurity OnlineBackup DeviceProtection TechSupport StreamingTV StreamingMovies       Contract PaperlessBilling             PaymentMethod  MonthlyCharges TotalCharges Churn
+7590-VHVEG Female              0     Yes         No       1           No No phone service             DSL             No          Yes               No          No          No              No Month-to-month              Yes          Electronic check           29.85        29.85    No
+5575-GNVDE   Male              0      No         No      34          Yes               No             DSL            Yes           No              Yes          No          No              No       One year               No              Mailed check           56.95       1889.5    No
+3668-QPYBK   Male              0      No         No       2          Yes               No             DSL            Yes          Yes               No          No          No              No Month-to-month              Yes              Mailed check           53.85       108.15   Yes
+7795-CFOCW   Male              0      No         No      45           No No phone service             DSL            Yes           No              Yes         Yes          No              No       One year               No Bank transfer (automatic)           42.30      1840.75    No
+9237-HQITU Female              0      No         No       2          Yes               No     Fiber optic             No           No               No          No          No              No Month-to-month              Yes          Electronic check           70.70       151.65   Yes
+
+Missing-value analysis
+------------------------
+                  missing_count  missing_percentage
+customerID                    0                0.00
+gender                        0                0.00
+SeniorCitizen                 0                0.00
+Partner                       0                0.00
+Dependents                    0                0.00
+tenure                        0                0.00
+PhoneService                  0                0.00
+MultipleLines                 0                0.00
+InternetService               0                0.00
+OnlineSecurity                0                0.00
+OnlineBackup                  0                0.00
+DeviceProtection              0                0.00
+TechSupport                   0                0.00
+StreamingTV                   0                0.00
+StreamingMovies               0                0.00
+Contract                      0                0.00
+PaperlessBilling              0                0.00
+PaymentMethod                 0                0.00
+MonthlyCharges                0                0.00
+TotalCharges                 11                0.16
+Churn                         0                0.00
+TotalCharges numeric-coercion missing count: 11 (row indices, zero-based): [488, 753, 936, 1082, 1340, 3331, 3826, 4380, 5218, 6670, 6754]
+TotalCharges analysis conversion is in-memory only; the source CSV remains unchanged.
+
+Duplicate complete records: 0
+
+Unique values in categorical (object/category) columns
+--------------------------------------------------------
+- customerID: 7043 unique values; sample=['7590-VHVEG', '5575-GNVDE', '3668-QPYBK', '7795-CFOCW', '9237-HQITU', '9305-CDSKC', '1452-KIOVK', '6713-OKOMC', '7892-POOKP', '6388-TABGU'] (high-cardinality; values truncated)
+- gender: ['Female', 'Male']
+- Partner: ['Yes', 'No']
+- Dependents: ['No', 'Yes']
+- PhoneService: ['No', 'Yes']
+- MultipleLines: ['No phone service', 'No', 'Yes']
+- InternetService: ['DSL', 'Fiber optic', 'No']
+- OnlineSecurity: ['No', 'Yes', 'No internet service']
+- OnlineBackup: ['Yes', 'No', 'No internet service']
+- DeviceProtection: ['No', 'Yes', 'No internet service']
+- TechSupport: ['No', 'Yes', 'No internet service']
+- StreamingTV: ['No', 'Yes', 'No internet service']
+- StreamingMovies: ['No', 'Yes', 'No internet service']
+- Contract: ['Month-to-month', 'One year', 'Two year']
+- PaperlessBilling: ['Yes', 'No']
+- PaymentMethod: ['Electronic check', 'Mailed check', 'Bank transfer (automatic)', 'Credit card (automatic)']
+- TotalCharges: 6531 unique values; sample=['29.85', '1889.5', '108.15', '1840.75', '151.65', '820.5', '1949.4', '301.9', '3046.05', '3487.95'] (high-cardinality; values truncated)
+- Churn: ['No', 'Yes']
+
+Numerical column statistics (TotalCharges coerced to numeric in memory)
+---------------------------------------------------------------------
+                 count         mean          std    min     25%       50%        75%     max
+SeniorCitizen   7043.0     0.162147     0.368612    0.0     0.0       0.0        0.0     1.0
+tenure          7043.0    32.371149    24.559481    0.0     9.0      29.0       55.0    72.0
+MonthlyCharges  7043.0    64.761692    30.090047  18.25    35.5     70.35      89.85  118.75
+TotalCharges    7032.0  2283.300441  2266.771362   18.8  401.45  1397.475  3794.7375  8684.8
+
+Churn target distribution
+--------------------------
+       count  percentage
+Churn                   
+No      5174       73.46
+Yes     1869       26.54
+Yes: 1,869 (26.54%)
+No:  5,174 (73.46%)
+
+Potential preprocessing issues
+------------------------------
+- TotalCharges is read as text in the source; 11 whitespace-only entries are expected in this file. Convert with numeric coercion in a separate preprocessing pipeline and decide explicitly how to represent these rows (they have tenure 0).
+- customerID is a high-cardinality identifier; exclude it from model features while retaining separately only if operationally needed.
+- Several service columns use values such as 'No internet service' or 'No phone service'; preserve their meaning and do not conflate them with missing values.
+- Churn classes are imbalanced; use appropriate stratified evaluation and report class-aware metrics in the modeling phase. Do not rebalance at this inspection stage.
+- Confirm the prediction time window and investigate leakage before selecting features.
+
+Recommendations for the next phase
+-----------------------------------
+1. Keep this downloaded CSV immutable and use versioned derived data for any cleaning.
+2. Define a feature/target data dictionary and explicitly handle TotalCharges blanks without dropping or editing raw rows.
+3. Build train-only imputing/encoding transforms after a leakage-safe stratified split; consider temporal splitting only if valid chronology is available.
+4. Compare the planned classifiers using precision, recall, F1, ROC-AUC, precision-recall metrics, and probability calibration; do not infer model quality from EDA.
+5. Document dataset provenance and the scope/terms of the IBM repository license when redistributing the data.
+
+Generated EDA charts
+----------------------
+- backend/ml/reports/eda/churn_class_distribution.png
+- backend/ml/reports/eda/seniorcitizen_distribution.png
+- backend/ml/reports/eda/tenure_distribution.png
+- backend/ml/reports/eda/monthlycharges_distribution.png
+- backend/ml/reports/eda/totalcharges_distribution.png
+- backend/ml/reports/eda/gender_distribution.png
+- backend/ml/reports/eda/partner_distribution.png
+- backend/ml/reports/eda/dependents_distribution.png
+- backend/ml/reports/eda/phoneservice_distribution.png
+- backend/ml/reports/eda/multiplelines_distribution.png
+- backend/ml/reports/eda/internetservice_distribution.png
+- backend/ml/reports/eda/onlinesecurity_distribution.png
+- backend/ml/reports/eda/onlinebackup_distribution.png
+- backend/ml/reports/eda/deviceprotection_distribution.png
+- backend/ml/reports/eda/techsupport_distribution.png
+- backend/ml/reports/eda/streamingtv_distribution.png
+- backend/ml/reports/eda/streamingmovies_distribution.png
+- backend/ml/reports/eda/contract_distribution.png
+- backend/ml/reports/eda/paperlessbilling_distribution.png
+- backend/ml/reports/eda/paymentmethod_distribution.png
+
+No rows/columns were removed, no model was trained, and no balancing was performed.

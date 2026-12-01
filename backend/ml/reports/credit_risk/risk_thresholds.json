@@ -1,0 +1,9 @@
+{
+  "thresholds": {
+    "low_max": 0.10,
+    "medium_max": 0.25,
+    "high_max": 0.50
+  },
+  "labels": ["Low Risk", "Moderate Risk", "High Risk", "Very High Risk"],
+  "note": "Educational communication bands only. They are not validated lending policies or approval criteria."
+}

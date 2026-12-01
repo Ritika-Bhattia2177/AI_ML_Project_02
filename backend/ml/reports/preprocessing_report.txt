@@ -1,0 +1,99 @@
+FinGuard AI — Customer Churn Cleaning and Split Report
+==============================================================
+Source: backend/ml/data/raw/telco_customer_churn.csv
+Original dimensions: 7,043 rows × 21 columns
+Cleaned dimensions: 7,043 rows × 21 columns
+Records retained: 7,043 / 7,043; no rows removed.
+
+Missing values before cleaning (including whitespace-only blanks)
+------------------------------------------------
+customerID           0
+gender               0
+SeniorCitizen        0
+Partner              0
+Dependents           0
+tenure               0
+PhoneService         0
+MultipleLines        0
+InternetService      0
+OnlineSecurity       0
+OnlineBackup         0
+DeviceProtection     0
+TechSupport          0
+StreamingTV          0
+StreamingMovies      0
+Contract             0
+PaperlessBilling     0
+PaymentMethod        0
+MonthlyCharges       0
+TotalCharges        11
+Churn                0
+
+Missing values after whitespace normalization and numeric conversion
+--------------------------------------------------------------------
+customerID           0
+gender               0
+SeniorCitizen        0
+Partner              0
+Dependents           0
+tenure               0
+PhoneService         0
+MultipleLines        0
+InternetService      0
+OnlineSecurity       0
+OnlineBackup         0
+DeviceProtection     0
+TechSupport          0
+StreamingTV          0
+StreamingMovies      0
+Contract             0
+PaperlessBilling     0
+PaymentMethod        0
+MonthlyCharges       0
+TotalCharges        11
+Churn                0
+
+TotalCharges handling
+------------------------
+Converted with pd.to_numeric(errors='coerce'); 11 blank/whitespace entries became NaN.
+All 11 affected rows have tenure = 0: True.
+No records were dropped or values filled before splitting. The configured median imputer will be fitted on training data only when a future model-training workflow calls fit().
+
+Duplicate checks
+----------------
+Duplicate complete records: 0
+Duplicate customerID values: 0
+Duplicates are reported and cause validation to stop rather than being silently deleted.
+
+Feature configuration
+----------------------
+Numerical features (4): SeniorCitizen, tenure, MonthlyCharges, TotalCharges
+Categorical features (15): gender, Partner, Dependents, PhoneService, MultipleLines, InternetService, OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV, StreamingMovies, Contract, PaperlessBilling, PaymentMethod
+Excluded from model input: customerID, Churn
+Meaningful values 'No internet service' and 'No phone service' are preserved as categorical levels.
+
+Target encoding
+--------------
+No → 0; Yes → 1. Only these two source labels are accepted.
+
+Train/test split (source-row indices are zero-based)
+----------------------------------------------------
+Method: train_test_split(test_size=0.20, random_state=42, stratify=Churn)
+Training records: 5,634
+  No (0): 4,139 (73.46%)
+  Yes (1): 1,495 (26.54%)
+Testing records: 1,409
+  No (0): 1,035 (73.46%)
+  Yes (1): 374 (26.54%)
+Train/test source-row overlap: 0
+Train/test customerID overlap: 0
+Split index artifact: backend/ml/data/processed/train_test_split_indices.csv
+
+Leakage and fit status
+-----------------------
+The preprocessing ColumnTransformer/Pipelines are defined in preprocess_dataset.py and are unfitted.
+No transformations were fit on the full dataset or test data. Future training must call preprocessor.fit(X_train) only, then transform validation/test/inference rows.
+customerID and Churn are excluded from the model feature lists; Churn is held separately as the target.
+No model was trained and no resampling/SMOTE was applied.
+
+Cleaned output: backend/ml/data/processed/cleaned_customer_churn.csv

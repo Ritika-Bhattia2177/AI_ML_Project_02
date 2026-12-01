@@ -1,0 +1,11 @@
+# scikit-learn is pinned to the version used to serialize the committed model.
+fastapi==0.165.0
+joblib==1.6.0
+numpy==2.5.5
+pandas==3.1.1
+pydantic==2.14.4
+python-multipart==0.0.34
+scikit-learn==1.9.1
+xlrd==2.0.2
+SQLAlchemy==2.1.9
+uvicorn==0.54.0

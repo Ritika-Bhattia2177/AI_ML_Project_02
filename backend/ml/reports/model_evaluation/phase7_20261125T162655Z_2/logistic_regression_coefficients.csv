@@ -1,0 +1,33 @@
+feature,category_level,transformed_feature,display_label,coefficient_log_odds,odds_ratio_for_one_transformed_unit,direction
+TenureGroup,New,categorical__TenureGroup_New,TenureGroup = New,0.8891306381935006,2.433013562533817,increases
+Contract,Month-to-month,categorical__Contract_Month-to-month,Contract = Month-to-month,0.7743649880364231,2.1692142127570104,increases
+InternetService,Fiber optic,categorical__InternetService_Fiber optic,InternetService = Fiber optic,0.5324374175898081,1.7030783668965126,increases
+TotalServices,,numerical__TotalServices,TotalServices (per standardized unit),0.3928972418586584,1.4812661693500826,increases
+OnlineSecurity,No,categorical__OnlineSecurity_No,OnlineSecurity = No,0.3045043756041883,1.3559527931543272,increases
+PaymentMethod,Electronic check,categorical__PaymentMethod_Electronic check,PaymentMethod = Electronic check,0.26127006586065293,1.298578319753228,increases
+TechSupport,No,categorical__TechSupport_No,TechSupport = No,0.2429374783872093,1.2749889072637,increases
+SeniorCitizen,,numerical__SeniorCitizen,SeniorCitizen (per standardized unit),0.06255235242891763,1.0645501892471494,increases
+PaperlessBilling,Yes,categorical__PaperlessBilling_Yes,PaperlessBilling = Yes,0.057495339586088844,1.0591803344244648,increases
+AverageMonthlySpend,,numerical__AverageMonthlySpend,AverageMonthlySpend (per standardized unit),0.003527226766134755,1.0035334547508166,increases
+Dependents,No,categorical__Dependents_No,Dependents = No,-0.020764661196172617,0.979449439908098,decreases
+Contract,One year,categorical__Contract_One year,Contract = One year,-0.08480545403993911,0.9186909946387677,decreases
+PaymentMethod,Mailed check,categorical__PaymentMethod_Mailed check,PaymentMethod = Mailed check,-0.10944616798959646,0.8963304143315902,decreases
+gender,Male,categorical__gender_Male,gender = Male,-0.11814465530977133,0.8885675073094385,decreases
+Partner,No,categorical__Partner_No,Partner = No,-0.125431463725486,0.882116219314693,decreases
+Partner,Yes,categorical__Partner_Yes,Partner = Yes,-0.1308861145862613,0.8773176823891429,decreases
+TenureGroup,Medium,categorical__TenureGroup_Medium,TenureGroup = Medium,-0.13094523282150544,0.877265818449079,decreases
+gender,Female,categorical__gender_Female,gender = Female,-0.1381729230019768,0.8709480717682082,decreases
+TechSupport,Yes,categorical__TechSupport_Yes,TechSupport = Yes,-0.19279306902821505,0.8246526026487888,decreases
+PaymentMethod,Credit card (automatic),categorical__PaymentMethod_Credit card (automatic),PaymentMethod = Credit card (automatic),-0.19435068496079708,0.8233691104694889,decreases
+PaymentMethod,Bank transfer (automatic),categorical__PaymentMethod_Bank transfer (automatic),PaymentMethod = Bank transfer (automatic),-0.21379079122202085,0.807517307061086,decreases
+Dependents,Yes,categorical__Dependents_Yes,Dependents = Yes,-0.23555291711557608,0.7901338502982381,decreases
+MonthlyCharges,,numerical__MonthlyCharges,MonthlyCharges (per standardized unit),-0.24367932818156296,0.7837389169547502,decreases
+OnlineSecurity,Yes,categorical__OnlineSecurity_Yes,OnlineSecurity = Yes,-0.254359966245199,0.7754126294304354,decreases
+InternetService,No,categorical__InternetService_No,InternetService = No,-0.30646198767075045,0.7360464964893638,decreases
+TechSupport,No internet service,categorical__TechSupport_No internet service,TechSupport = No internet service,-0.30646198767075045,0.7360464964893638,decreases
+OnlineSecurity,No internet service,categorical__OnlineSecurity_No internet service,OnlineSecurity = No internet service,-0.30646198767075045,0.7360464964893638,decreases
+TenureGroup,Long,categorical__TenureGroup_Long,TenureGroup = Long,-0.3078215937977333,0.7350464431563644,decreases
+PaperlessBilling,No,categorical__PaperlessBilling_No,PaperlessBilling = No,-0.3138129178978291,0.7306557079796642,decreases
+InternetService,DSL,categorical__InternetService_DSL,InternetService = DSL,-0.4822930082308112,0.6173661418994689,decreases
+TenureGroup,Very Long,categorical__TenureGroup_Very Long,TenureGroup = Very Long,-0.7066813898860179,0.493278483145752,decreases
+Contract,Two year,categorical__Contract_Two year,Contract = Two year,-0.9458771123082435,0.38833880473309934,decreases

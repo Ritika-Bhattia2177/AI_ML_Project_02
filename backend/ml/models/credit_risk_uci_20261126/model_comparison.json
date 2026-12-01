@@ -1,0 +1,71 @@
+[
+  {
+    "model": "Logistic Regression",
+    "best_params": {
+      "classifier__C": 10.0
+    },
+    "cv_f1": 0.5234620200849222,
+    "accuracy": 0.731,
+    "precision": 0.42568617296737443,
+    "recall": 0.6194423511680482,
+    "f1": 0.5046040515653776,
+    "roc_auc": 0.7359736729348851,
+    "confusion_matrix": [
+      [
+        3564,
+        1109
+      ],
+      [
+        505,
+        822
+      ]
+    ]
+  },
+  {
+    "model": "Decision Tree",
+    "best_params": {
+      "classifier__max_depth": 5,
+      "classifier__min_samples_leaf": 10
+    },
+    "cv_f1": 0.5302356710909941,
+    "accuracy": 0.7418333333333333,
+    "precision": 0.4416403785488959,
+    "recall": 0.6330067822155238,
+    "f1": 0.5202849179312481,
+    "roc_auc": 0.7607057716320295,
+    "confusion_matrix": [
+      [
+        3611,
+        1062
+      ],
+      [
+        487,
+        840
+      ]
+    ]
+  },
+  {
+    "model": "Gradient Boosting",
+    "best_params": {
+      "classifier__learning_rate": 0.1,
+      "classifier__max_depth": 2,
+      "classifier__n_estimators": 100
+    },
+    "cv_f1": 0.46860761284281055,
+    "accuracy": 0.8198333333333333,
+    "precision": 0.6824925816023739,
+    "recall": 0.346646571213263,
+    "f1": 0.45977011494252873,
+    "roc_auc": 0.7750558734128348,
+    "confusion_matrix": [
+      [
+        4459,
+        214
+      ],
+      [
+        867,
+        460
+      ]
+    ]
+  }
+]

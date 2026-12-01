@@ -1,0 +1,15 @@
+feature,max_abs_coefficient,max_abs_term,strongest_positive_term,strongest_positive_coefficient,strongest_negative_term,strongest_negative_coefficient
+TenureGroup,0.8891306381935006,TenureGroup = New,TenureGroup = New,0.8891306381935006,TenureGroup = Very Long,-0.7066813898860179
+InternetService,0.5324374175898081,InternetService = Fiber optic,InternetService = Fiber optic,0.5324374175898081,InternetService = DSL,-0.4822930082308112
+TotalServices,0.3928972418586584,TotalServices (per standardized unit),TotalServices (per standardized unit),0.3928972418586584,TotalServices (per standardized unit),0.3928972418586584
+PaymentMethod,0.26127006586065293,PaymentMethod = Electronic check,PaymentMethod = Electronic check,0.26127006586065293,PaymentMethod = Bank transfer (automatic),-0.21379079122202085
+SeniorCitizen,0.06255235242891763,SeniorCitizen (per standardized unit),SeniorCitizen (per standardized unit),0.06255235242891763,SeniorCitizen (per standardized unit),0.06255235242891763
+AverageMonthlySpend,0.003527226766134755,AverageMonthlySpend (per standardized unit),AverageMonthlySpend (per standardized unit),0.003527226766134755,AverageMonthlySpend (per standardized unit),0.003527226766134755
+Partner,-0.1308861145862613,Partner = Yes,Partner = No,-0.125431463725486,Partner = Yes,-0.1308861145862613
+gender,-0.1381729230019768,gender = Female,gender = Male,-0.11814465530977133,gender = Female,-0.1381729230019768
+Dependents,-0.23555291711557608,Dependents = Yes,Dependents = No,-0.020764661196172617,Dependents = Yes,-0.23555291711557608
+MonthlyCharges,-0.24367932818156296,MonthlyCharges (per standardized unit),MonthlyCharges (per standardized unit),-0.24367932818156296,MonthlyCharges (per standardized unit),-0.24367932818156296
+OnlineSecurity,-0.30646198767075045,OnlineSecurity = No internet service,OnlineSecurity = No,0.3045043756041883,OnlineSecurity = No internet service,-0.30646198767075045
+TechSupport,-0.30646198767075045,TechSupport = No internet service,TechSupport = No,0.2429374783872093,TechSupport = No internet service,-0.30646198767075045
+PaperlessBilling,-0.3138129178978291,PaperlessBilling = No,PaperlessBilling = Yes,0.057495339586088844,PaperlessBilling = No,-0.3138129178978291
+Contract,-0.9458771123082435,Contract = Two year,Contract = Month-to-month,0.7743649880364231,Contract = Two year,-0.9458771123082435

@@ -1,0 +1,15 @@
+{
+  "thresholds": {
+    "low_max": 0.3,
+    "medium_max": 0.6,
+    "high_max": 0.8
+  },
+  "boundary_semantics": {
+    "low": "0 <= p <= low_max",
+    "medium": "low_max < p <= medium_max",
+    "high": "medium_max < p <= high_max",
+    "critical": "high_max < p <= 1"
+  },
+  "decision_threshold_for_predicted_class": 0.5,
+  "configurable": true
+}
